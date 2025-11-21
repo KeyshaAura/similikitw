@@ -35,7 +35,7 @@ if (!$buku) {
             </div>
 
             <div class="form-group">
-                <label for="pengarang">Pengarang</label>
+                <label for="pengarang">Pengarang buku</label>
                 <input type="text" id="pengarang" name="pengarang" value="<?= htmlspecialchars($buku['pengarang']) ?>" required>
             </div>
 
